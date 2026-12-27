@@ -9,7 +9,6 @@
 - **InkFlow** — Text-to-handwriting web app with rich-text editing, LaTeX math rendering, custom fonts, and scanned-page export.
 - **Bayora Sentinel** — AI safety testing firewall using Sandwich Prompt isolation and LLM-as-a-Judge evaluation.
 - **AKA Ignition: Flame in Freefall** — Hybrid semantic-lexical RAG dashboard built for NASA Space Apps Challenge 2026.
-- **Kiityan** — Campus social platform for `@kiit.ac.in` students (Next.js + Supabase).
 
 ---
 
